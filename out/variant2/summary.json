@@ -1,0 +1,15 @@
+{
+  "variant": 2,
+  "image": "coins",
+  "shape": [
+    303,
+    384
+  ],
+  "counts": {
+    "sobel": 17,
+    "scharr": 17,
+    "canny": 21
+  },
+  "min_area": 250.0,
+  "max_area": 4500.0
+}

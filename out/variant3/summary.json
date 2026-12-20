@@ -1,0 +1,32 @@
+{
+  "variant": 3,
+  "image": "astronaut",
+  "shape": [
+    512,
+    512,
+    3
+  ],
+  "classes": [
+    {
+      "class": "orange_suit",
+      "label_ru": "Оранжевый скафандр",
+      "object_count": 7,
+      "total_area_px": 55462,
+      "share_percent": 21.16
+    },
+    {
+      "class": "blue_bg",
+      "label_ru": "Синие элементы / фон",
+      "object_count": 4,
+      "total_area_px": 4308,
+      "share_percent": 1.64
+    },
+    {
+      "class": "white_helmet",
+      "label_ru": "Светлые детали / шлем",
+      "object_count": 16,
+      "total_area_px": 59194,
+      "share_percent": 22.58
+    }
+  ]
+}

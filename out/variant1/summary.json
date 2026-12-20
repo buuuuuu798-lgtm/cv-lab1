@@ -1,0 +1,90 @@
+{
+  "variant": 1,
+  "image": "camera",
+  "shape": [
+    512,
+    512
+  ],
+  "noise_metrics": [
+    {
+      "sigma": 5.0,
+      "psnr_noisy": 34.173,
+      "ssim_noisy": 0.832,
+      "psnr_gaussian": 29.221,
+      "ssim_gaussian": 0.8466,
+      "psnr_median": 27.916,
+      "ssim_median": 0.7833
+    },
+    {
+      "sigma": 10.0,
+      "psnr_noisy": 28.241,
+      "ssim_noisy": 0.6107,
+      "psnr_gaussian": 28.904,
+      "ssim_gaussian": 0.8084,
+      "psnr_median": 27.662,
+      "ssim_median": 0.7521
+    },
+    {
+      "sigma": 15.0,
+      "psnr_noisy": 24.798,
+      "ssim_noisy": 0.4631,
+      "psnr_gaussian": 28.429,
+      "ssim_gaussian": 0.7563,
+      "psnr_median": 27.316,
+      "ssim_median": 0.7093
+    },
+    {
+      "sigma": 20.0,
+      "psnr_noisy": 22.398,
+      "ssim_noisy": 0.3679,
+      "psnr_gaussian": 27.849,
+      "ssim_gaussian": 0.7024,
+      "psnr_median": 26.845,
+      "ssim_median": 0.663
+    },
+    {
+      "sigma": 30.0,
+      "psnr_noisy": 19.144,
+      "ssim_noisy": 0.2537,
+      "psnr_gaussian": 26.51,
+      "ssim_gaussian": 0.5989,
+      "psnr_median": 25.769,
+      "ssim_median": 0.5636
+    },
+    {
+      "sigma": 40.0,
+      "psnr_noisy": 16.885,
+      "ssim_noisy": 0.1891,
+      "psnr_gaussian": 25.157,
+      "ssim_gaussian": 0.5123,
+      "psnr_median": 24.7,
+      "ssim_median": 0.4768
+    }
+  ],
+  "contrast_metrics": [
+    {
+      "method": "original",
+      "mean": 129.06,
+      "std": 73.64,
+      "entropy": 7.232,
+      "psnr_vs_orig": "inf",
+      "ssim_vs_orig": 1.0
+    },
+    {
+      "method": "hist_eq",
+      "mean": 128.6,
+      "std": 73.67,
+      "entropy": 6.945,
+      "psnr_vs_orig": 22.028,
+      "ssim_vs_orig": 0.8587
+    },
+    {
+      "method": "clahe",
+      "mean": 132.75,
+      "std": 67.64,
+      "entropy": 7.687,
+      "psnr_vs_orig": 22.113,
+      "ssim_vs_orig": 0.8344
+    }
+  ]
+}

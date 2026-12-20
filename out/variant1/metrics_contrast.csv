@@ -1,0 +1,4 @@
+method,mean,std,entropy,psnr_vs_orig,ssim_vs_orig
+original,129.06,73.64,7.232,inf,1.0
+hist_eq,128.6,73.67,6.945,22.028,0.8587
+clahe,132.75,67.64,7.687,22.113,0.8344

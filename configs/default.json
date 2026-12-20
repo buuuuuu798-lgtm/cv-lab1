@@ -1,0 +1,54 @@
+{
+  "out_dir": "out",
+  "data_dir": "data",
+  "seed": 42,
+  "variant1": {
+    "image": "camera",
+    "sigmas": [5, 10, 15, 20, 30, 40],
+    "example_sigma": 20,
+    "gaussian_kernel": 5,
+    "median_kernel": 5,
+    "clahe_clip_limit": 2.0,
+    "clahe_tile_grid_size": [8, 8]
+  },
+  "variant2": {
+    "image": "coins",
+    "grad_percentile": 85.0,
+    "canny_low": 50,
+    "canny_high": 150,
+    "blur_kernel": 5,
+    "morph_kernel": 5,
+    "min_component_area": 80,
+    "min_area": 250,
+    "max_area": 4500
+  },
+  "variant3": {
+    "image": "astronaut",
+    "morph_kernel": 5,
+    "min_area": 150,
+    "overlay_alpha": 0.45,
+    "classes": [
+      {
+        "name": "orange_suit",
+        "label_ru": "Оранжевый скафандр",
+        "color_rgb": [255, 120, 20],
+        "hsv_low": [4, 110, 80],
+        "hsv_high": [22, 255, 255]
+      },
+      {
+        "name": "blue_bg",
+        "label_ru": "Синие элементы / фон",
+        "color_rgb": [40, 130, 240],
+        "hsv_low": [95, 45, 40],
+        "hsv_high": [132, 255, 255]
+      },
+      {
+        "name": "white_helmet",
+        "label_ru": "Светлые детали / шлем",
+        "color_rgb": [70, 220, 110],
+        "hsv_low": [0, 0, 185],
+        "hsv_high": [179, 48, 255]
+      }
+    ]
+  }
+}
